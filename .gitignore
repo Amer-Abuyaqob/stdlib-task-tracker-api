@@ -1,0 +1,19 @@
+# Byte-compiled files
+__pycache__/
+*.pyc
+
+# SQLite database (created at runtime)
+app/tasks.db
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# VSCode/JetBrains/other IDE project configs
+.vscode/
+.idea/
+*.swp
+
+# Ignore markdown files that shouldn't be pushed (except main docs)
+TASKS_API_README.md
+INTERVIEW_NOTES.md
